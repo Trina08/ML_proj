@@ -1,0 +1,13 @@
+# Virtual environments
+.venv/
+venv/
+
+# PyCharm IDE files
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
